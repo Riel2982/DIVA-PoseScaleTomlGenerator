@@ -89,7 +89,11 @@ The code has been generated using Microsoft Copilot and Antigravity, with some m
 - UI表示は今後変更する可能性があります。
 - Toml Profileリスト・PoseScaleリスト・PoseIDリストは自動保存されますが、各タブの右側編集画面およびGeneral Settingsは保存ボタンをクリックする必要があります。
     - Undo / Redo機能で概ね編集ミスをカバー可能です。
-
+- **Smart App Controlがオンだと起動できない場合**
+    - 本ツールは署名されていないため、Windows 11の「Smart App Control」が有効な環境では起動できません。
+    - 回避するにはSACをオフにする必要がありますが、SACは個別設定ではなく全アプリ共通のセキュリティ機能です。オフにすると、未署名のアプリ全般に対する保護が失われます。
+      ```Windows Security → アプリとブラウザの制御 → Smart App Control → オフ```
+    - ※セキュリティ上のリスクを承知の上で、自己判断・自己責任でお願いします。
 
 ## 更新履歴
 ### beta0 (2025-11-21)
